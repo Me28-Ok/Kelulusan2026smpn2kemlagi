@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman Kelulusan Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <img src="https://via.placeholder.com/100" alt="Logo Sekolah" class="logo">
+            <h1>SMA NEGERI 1 JAYAKARTA</h1>
+            <p class="subtitle">Pengumuman Kelulusan Siswa Tahun Ajaran 2025/2026</p>
+        </header>
+
+        <hr>
+
+        <!-- Form Pencarian -->
+        <main>
+            <section class="search-section">
+                <h3>Cek Status Kelulusan Anda</h3>
+                <p>Masukkan NISN (Nomor Induk Siswa Nasional) resmi kamu pada kolom di bawah ini:</p>
+                
+                <div class="search-box">
+                    <input type="number" id="nisnInput" placeholder="Contoh: 0012345678" required>
+                    <button onclick="cekKelulusan()">Periksa</button>
+                </div>
+            </section>
+
+            <!-- Tempat Menampilkan Hasil (Default Tersembunyi) -->
+            <section id="resultSection" class="result-section hidden">
+                <div class="card">
+                    <h2>Hasil Pencarian</h2>
+                    <table class="table-biodata">
+                        <tr>
+                            <td><strong>Nama Siswa</strong></td>
+                            <td>: <span id="resNama">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>NISN</strong></td>
+                            <td>: <span id="resNisn">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kelas</strong></td>
+                            <td>: <span id="resKelas">-</span></td>
+                        </tr>
+                    </table>
+
+                    <!-- Status Kelulusan -->
+                    <div id="statusBadge" class="badge">LULUS</div>
+
+                    <!-- Detail Nilai -->
+                    <table class="table-nilai">
+                        <thead>
+                            <tr>
+                                <th>Mata Pelajaran</th>
+                                <th>Nilai Akhir</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Matematika</td>
+                                <td id="nMat">-</td>
+                            </tr>
+                            <tr>
+                                <td>Bahasa Indonesia</td>
+                                <td id="nInd">-</td>
+                            </tr>
+                            <tr>
+                                <td>Bahasa Inggris</td>
+                                <td id="nIng">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="note">*Cetak halaman ini atau hubungi tata usaha sekolah untuk pengambilan SKL (Surat Keterangan Lulus) fisik.</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 SMAN 1 Jayakarta. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
